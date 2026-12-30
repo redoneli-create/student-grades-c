@@ -11,7 +11,6 @@
 - 列出全部学生，显示总分和平均分
 - 按 id / name / total / average / math / english / c 排序
 - 统计：各科平均分、及格率、最高/最低总分、全科及格人数
-- 启动时读取 students.csv，修改后自动保存
 - 不带参数时进入交互菜单
 
 ## 编译
@@ -85,16 +84,6 @@ id,name,class,math,english,c
 ```
 
 姓名和班级里不能有逗号；成绩范围是 0 到 100；学号不能重复。字段用简单的逗号分隔，没有做完整的 CSV 转义。
-
-## 测试
-
-```bash
-python tests/test.py
-# 或者
-make test
-```
-
-测试会创建临时目录，覆盖添加、列表、搜索、修改、删除、排序、统计、CSV 读写、重复学号、非法成绩和交互菜单。本机 Windows + MinGW GCC 14.2 + Python 3.12，11 个用例通过。
 
 ## 代码结构
 
